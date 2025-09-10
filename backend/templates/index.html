@@ -1,0 +1,47 @@
+<form action="/" method="post">
+    <div class="form-group">
+        <label for="symptoms">Select Symptoms (comma separated):</label>
+        <input type="text" class="form-control" id="symptoms" name="symptoms" placeholder="e.g. itching, skin_rash">
+    </div>
+    <br>
+    <button type="submit" class="btn btn-danger btn-lg" style="width: 100%;">Predict</button>
+</form>
+
+{% if message %}
+<p class="text-warning">{{ message }}</p>
+{% endif %}
+
+{% if result %}
+<div class="mt-4 p-3" style="background: #f8f9fa; border-radius: 10px;">
+    <h3>Predicted Disease: {{ result.disease }}</h3>
+    <p><strong>Description:</strong> {{ result.description }}</p>
+    <p><strong>Precautions:</strong>
+        <ul>
+            {% for p in result.precautions %}
+                <li>{{ p }}</li>
+            {% endfor %}
+        </ul>
+    </p>
+    <p><strong>Medications:</strong>
+        <ul>
+            {% for m in result.medications %}
+                <li>{{ m }}</li>
+            {% endfor %}
+        </ul>
+    </p>
+    <p><strong>Diets:</strong>
+        <ul>
+            {% for d in result.diets %}
+                <li>{{ d }}</li>
+            {% endfor %}
+        </ul>
+    </p>
+    <p><strong>Workout:</strong>
+        <ul>
+            {% for w in result.workout %}
+                <li>{{ w }}</li>
+            {% endfor %}
+        </ul>
+    </p>
+</div>
+{% endif %}

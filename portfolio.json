@@ -1,0 +1,7 @@
+{
+  "title": "Application AI Doctor",
+  "description": "Application d'intelligence artificielle permettant de prédire des maladies à partir des symptômes saisis par l'utilisateur. Le système fournit une description de la maladie, des précautions à prendre, des médicaments possibles, un régime alimentaire conseillé et des exercices adaptés.",
+  "technologies": ["Flask", "React", "Python", "Scikit-learn", "Pandas", "NumPy"],
+  "videoEmbedUrl": "https://www.youtube.com/embed/chuT7RxppvQ",
+  "liveUrl": "https://www.monsite.com/ai-doctor-demo"
+}
